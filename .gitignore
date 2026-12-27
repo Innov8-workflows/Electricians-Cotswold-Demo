@@ -6,3 +6,8 @@
 !.github/
 !.github/**
 !index.html
+!media/
+!media/build/
+!media/build/*.webp
+!media/lights/
+!media/lights/*.webp
