@@ -11,3 +11,5 @@
 !media/build/*.webp
 !media/lights/
 !media/lights/*.webp
+!media/*.mp4
+!media/ev-poster.webp
