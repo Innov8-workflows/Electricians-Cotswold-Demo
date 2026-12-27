@@ -6,6 +6,7 @@
 !.github/
 !.github/**
 !index.html
+!og-card.jpg
 !media/
 !media/build/
 !media/build/*.webp
